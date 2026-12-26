@@ -4,7 +4,7 @@ layout: home
 
 ![calendar](calendar.jpg)
 
-Instructor: Seth Pate
+Instructor: [Seth Pate](https://spate.name/)
 
 ### Monday & Wednesday, Dec 5 & 7 - Presentations
 Held in our normal classroom.
